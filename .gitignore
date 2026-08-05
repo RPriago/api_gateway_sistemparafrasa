@@ -1,0 +1,10 @@
+# Environments
+.env
+
+# Go build artifacts (Opsional tapi disarankan)
+/api-gateway-skripsi
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
